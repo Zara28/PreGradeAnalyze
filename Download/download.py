@@ -7,7 +7,6 @@ from github import Github
 
 class DownloadFromGitHub:
     def __init__(self):
-        GITHUB_TOKEN = "123"
         self.SAVE_PATH = r"C:\Users\Alena\WorkFolder\Study\politech\mag\репы\\"
         self.g = Github(GITHUB_TOKEN)
         self.SEARCH_CONFIG = {
